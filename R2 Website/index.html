@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R² Solutions - Unlock AI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="transitions.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- SVG Filters for Liquid Glass Distortion -->
+    <svg width="0" height="0" style="position: absolute;">
+        <defs>
+            <!-- Liquid Glass Distortion Filter -->
+            <filter id="liquidGlass" x="-50%" y="-50%" width="200%" height="200%">
+                <!-- Displacement map for warping -->
+                <feTurbulence type="fractalNoise" baseFrequency="0.01" numOctaves="3" seed="1">
+                    <animate attributeName="seed" values="1;2;3;4;5;1" dur="10s" repeatCount="indefinite"/>
+                </feTurbulence>
+                <feDisplacementMap in="SourceGraphic" scale="20" xChannelSelector="R" yChannelSelector="G"/>
+                
+                <!-- Color distortion -->
+                <feColorMatrix type="matrix" values="
+                    1 0 0 0 0
+                    0 1 0 0 0
+                    0 0 1 0 0
+                    0 0 0 1 0
+                "/>
+                
+                <!-- Blur and glow -->
+                <feGaussianBlur stdDeviation="2"/>
+                <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="rgba(99, 102, 241, 0.5)"/>
+            </filter>
+            
+            <!-- Enhanced Liquid Glass Filter -->
+            <filter id="enhancedLiquidGlass" x="-50%" y="-50%" width="200%" height="200%">
+                <!-- Multiple turbulence layers for complex distortion -->
+                <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="4" seed="1">
+                    <animate attributeName="seed" values="1;5;10;15;20;1" dur="8s" repeatCount="indefinite"/>
+                </feTurbulence>
+                <feDisplacementMap in="SourceGraphic" scale="25" xChannelSelector="R" yChannelSelector="G"/>
+                
+                <!-- Second turbulence layer -->
+                <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="2">
+                    <animate attributeName="seed" values="2;8;14;20;26;2" dur="6s" repeatCount="indefinite"/>
+                </feTurbulence>
+                <feDisplacementMap in="SourceGraphic" scale="15" xChannelSelector="B" yChannelSelector="A"/>
+                
+                <!-- Color enhancement -->
+                <feColorMatrix type="saturate" values="1.5"/>
+                <feColorMatrix type="hueRotate" values="15"/>
+                
+                <!-- Advanced blur and glow -->
+                <feGaussianBlur stdDeviation="3"/>
+                <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="rgba(139, 92, 246, 0.6)"/>
+            </filter>
+        </defs>
+    </svg>
+</head>
+<body>
+    <!-- Particle System -->
+    <div class="particles-container" id="particlesContainer"></div>
+    
+    <!-- Page Transition Overlay -->
+    <div class="page-transition-overlay"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="logo-link">
+                    <img src="logo.png" alt="R² Solutions" class="logo-img">
+                </a>
+            </div>
+            <ul class="nav-menu">
+
+                <li><a href="why-us.html" class="nav-link">Why Us</a></li>
+                <li><a href="our-work.html" class="nav-link">Our Work</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Floating Stars Background (Covering Entire Page) -->
+    <div class="floating-stars" id="floatingStars"></div>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <!-- AI First Main Image -->
+            <div class="ai-first-main">
+                <img src="Ai_First_Gradient_Exact.png" alt="AI First" class="ai-first-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Unlock AI Section -->
+    <section class="unlock-ai-section liquid-glass-scroll">
+        <div class="container">
+            <div class="unlock-ai-content">
+                <div class="unlock-ai-text">
+                    <h2 class="section-title">Unlock AI</h2>
+                    <p class="unlock-ai-description">
+                        Transform your business with intelligent automation, data-driven insights, and AI-powered solutions that scale with your growth.
+                    </p>
+                </div>
+                <div class="unlock-ai-logo">
+                    <img src="R2.png" alt="R² Solutions" class="unlock-logo-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Solve Section -->
+    <section class="problems-section liquid-glass-scroll">
+        <div class="container">
+            <h2 class="section-title">What We Solve</h2>
+            <div class="problems-grid">
+                <div class="problem-card" data-problem="growth">
+                    <div class="problem-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>No Time to Work On Growth</h3>
+                    <p>Every day is a firefight. You're stuck in internal operations — chasing invoices, fixing mistakes, making sense of numbers — with no time left to imagine the future. We remove the daily chaos by identifying and automating what's dragging you down, so you can finally focus on growth.</p>
+                </div>
+                
+                <div class="problem-card" data-problem="tools">
+                    <div class="problem-icon">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <h3>Disconnected Tools and Teams</h3>
+                    <p>You've got software for every aspect of your business — but answers to basic questions and business insight are not at your fingertips and your team is stuck bridging the information gaps manually. We integrate and sync your tools and teams, so your people can stop patching and start producing.</p>
+                </div>
+                
+                <div class="problem-card" data-problem="marketing">
+                    <div class="problem-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Marketing Can't Prove ROI</h3>
+                    <p>You're spending money, running campaigns, trusting the team — but you're still guessing. Where's the proof that any of it works? We build transparent pipelines that show exactly what converts and why, giving you control and confidence in every dollar spent.</p>
+                </div>
+                
+                <div class="problem-card" data-problem="manual">
+                    <div class="problem-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Manual, Repetitive Work</h3>
+                    <p>Employees are wasting hours on manual tasks that should be instant and error-free. Payroll allocations to clerical busywork outpace value added roles. We automate those workflows so your team works smarter and can stay focused on scaling your business.</p>
+                </div>
+                
+                <div class="problem-card" data-problem="visibility">
+                    <div class="problem-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Lack of Visibility</h3>
+                    <p>Decisions are made more from gut feel than trusted data. You're essentially running the business in the dark. We bring clarity to your operations and the data you need to make good decisions now.</p>
+                </div>
+                
+                <div class="problem-card" data-problem="growth-wall">
+                    <div class="problem-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Growth has Hit a Wall</h3>
+                    <p>You've outgrown your current systems — but no one's had time to step back and rethink what is needed to continue or rekindle growth. We architect solutions that remove friction, reduce rework, and scale with your business.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI: Facilitated. Engineered. Harnessed Section -->
+    <section class="ai-harnessed-section liquid-glass-scroll">
+        <div class="container">
+            <h2 class="section-title">AI: Facilitated. Engineered. Harnessed.</h2>
+            <div class="ai-harnessed-content">
+                <div class="ai-harnessed-text">
+                    <p class="ai-harnessed-intro"><strong>We blend deep expertise with real-world execution.</strong> Our team brings cross-functional fluency across data architecture, enterprise systems, infrastructure, software engineering, operations, and AI.</p>
+                    
+                    <div class="ai-principles">
+                        <div class="principle">
+                            <h4>We work like owners, not outsiders</h4>
+                            <p>We step into your world to understand pain points from the inside out — and fix root causes, not just symptoms.</p>
+                        </div>
+                        <div class="principle">
+                            <h4>We diagnose, de-friction, and rebuild for scale</h4>
+                            <p>From mapping your workflows to re-architecting core systems, we systematically eliminate bottlenecks and inefficiencies.</p>
+                        </div>
+                        <div class="principle">
+                            <h4>We deploy advanced tooling where it actually drives value</h4>
+                            <p>LLMs, custom prompt chains, APIs, multi-agent logic, and tailored automations — not just flashy tech, but purpose built to your reality.</p>
+                        </div>
+                        <div class="principle">
+                            <h4>We don't bolt AI onto broken workflows</h4>
+                            <p>We know when to refactor, rewire, or build new — and we do it with speed, precision, and long-term impact in mind.</p>
+                        </div>
+                        <div class="principle">
+                            <h4>Our strategic use of AI gets you results faster than traditional consultants</h4>
+                            <p>Because we're not just advisors. We're builders, operators, and AI-native problem solvers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- CTA Section -->
+    <section class="cta-section liquid-glass-scroll">
+        <div class="container">
+            <div class="cta-content">
+                <h2>You don't need more hands. You need results.</h2>
+                <p>You need R² Solutions</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary page-transition">Reach Out</a>
+                    <a href="our-work.html" class="btn btn-secondary page-transition">See Our Work</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logo.png" alt="R² Solutions" class="footer-logo-img">
+                    <span>R² Solutions</span>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+
+                    <a href="why-us.html">Why Us</a>
+                    <a href="our-work.html">Our Work</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 R² Solutions - All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="transitions.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Work - R² Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="transitions.css">
+    <link rel="stylesheet" href="our-work.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="sub-page">
+    <!-- Page Transition Overlay -->
+    <div class="page-transition-overlay"></div>
+    
+    <!-- Floating Stars Background (Covering Entire Page) -->
+    <div class="floating-stars" id="floatingStars"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="logo-link">
+                    <img src="logo.png" alt="R² Solutions" class="logo-img">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="why-us.html" class="nav-link">Why Us</a></li>
+                <li><a href="agents.html" class="nav-link active">Our Work</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Floating Stars Background (Covering Entire Page) -->
+    <div class="floating-stars" id="floatingStars"></div>
+
+    <!-- Hero Section -->
+    <section id="cs-hero">
+        <div class="wrap">
+            <h1 class="grad">Our Work</h1>
+        </div>
+    </section>
+
+    <!-- Case Studies Rolodex Section -->
+    <section id="cs-rolodex" aria-label="Case Studies">
+        <div class="rolodex-chrome"></div>
+        <div class="cards" role="list">
+            <article class="card" role="listitem" data-case="eotc">
+                <img class="logo" src="assets/clients-error-on-the-clock.svg" alt="Error on the Clock">
+                <h3>We took massive folders filled with various customer documents and prompt engineered AI to convert all of that into a fielded, searchable, and marketable datalake of all their customers.</h3>
+                <ul class="tags"><li>Data Scrub</li><li>AI Structuring</li><li>CRM Integration</li></ul>
+            </article>
+            <article class="card" role="listitem" data-case="tdt">
+                <img class="logo" src="assets/clients-trusted-dental.svg" alt="Trusted Dental Technologies">
+                <h3>We replaced slow, error-prone Excel cost tracking with a unified, automated Cost-to-Serve system. By integrating data from multiple entities into Power BI, leadership gained instant, drill-down profitability insights by customer and service — enabling faster, smarter decisions.</h3>
+                <ul class="tags"><li>Power BI</li><li>Cost-to-Serve</li><li>ERP Integration</li></ul>
+            </article>
+            <article class="card" role="listitem" data-case="chvac">
+                <img class="logo" src="assets/clients-cassidy-hvac.svg" alt="Cassidy HVAC">
+                <h3>We rescued a broken customer database and used AI to segment and prioritize high-value cohorts. By pairing that with targeted, personalized marketing and a fully mapped call-center funnel, we reignited dormant revenue channels and restored confidence in campaign targeting.</h3>
+                <ul class="tags"><li>AI Segmentation</li><li>Data Rescue</li><li>Campaign Automation</li></ul>
+            </article>
+        </div>
+        <button class="nav prev" aria-label="Previous case"></button>
+        <button class="nav next" aria-label="Next case"></button>
+    </section>
+
+    <!-- Vertical Timeline Container -->
+    <div class="vertical-timeline-container">
+        <div id="timeline-svg"></div>
+    </div>
+
+    <!-- Challenge Section -->
+    <section class="case-section" id="challenge-section">
+        <div class="section-content">
+            <h4 class="grad">The Challenge</h4>
+            <p class="copy reveal"></p>
+        </div>
+    </section>
+    
+    <!-- What We Did Section -->
+    <section class="case-section" id="steps-section">
+        <div class="section-content">
+            <h4 class="grad">What We Did</h4>
+            <div class="steps-grid reveal-stagger" id="stepsGrid"></div>
+        </div>
+    </section>
+    
+    <!-- Results Section -->
+    <section class="case-section" id="results-section">
+        <div class="section-content">
+            <h4 class="grad reveal">The Results</h4>
+            <div class="results-content">
+                <div class="metrics-list reveal-stagger" id="metricsList"></div>
+                <blockquote class="client-quote reveal" id="clientQuote"></blockquote>
+                <a class="cta-button reveal" href="contact.html">Book a Strategy Call</a>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logo.png" alt="R² Solutions" class="footer-logo-img">
+                    <span>R² Solutions</span>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="why-us.html">Why Us</a>
+                    <a href="agents.html">Our Work</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 R² Solutions - All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="transitions.js"></script>
+    <script src="main.js"></script>
+    <script src="our-work.js"></script>
+</body>
+</html>

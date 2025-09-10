@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="900" height="1600" viewBox="0 0 900 1600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Single brand gradient aligned to the full rail -->
+    <linearGradient id="brand" gradientUnits="userSpaceOnUse" x1="128" y1="120" x2="128" y2="1480">
+      <stop offset="0%" stop-color="#7B61FF"/>
+      <stop offset="100%" stop-color="#1FB6FF"/>
+    </linearGradient>
+
+    <!-- Clip controls how far the light has progressed -->
+    <clipPath id="progressClip">
+      <!-- y=120 is the rail top; set height dynamically in your app -->
+      <rect x="0" y="120" width="900" height="0"/>
+    </clipPath>
+
+    <style>
+      .rail-bg{fill:#14161A; stroke:#1A1C21; stroke-width:2;}
+      .rail-lit{fill:url(#brand);}
+      .node-lit{fill:url(#brand);} /* circles only appear on the lit layer */
+    </style>
+  </defs>
+
+  <!-- BASE (incomplete): ONLY the dark rail -->
+  <rect class="rail-bg" x="120" y="120" width="16" height="1360" rx="8"/>
+
+  <!-- PROGRESS (revealed): gradient rail + created nodes -->
+  <g clip-path="url(#progressClip)">
+    <rect class="rail-lit" x="120" y="120" width="16" height="1360" rx="8"/>
+    <circle class="node-lit" cx="128" cy="300" r="26"/>
+    <circle class="node-lit" cx="128" cy="560" r="26"/>
+    <circle class="node-lit" cx="128" cy="820" r="26"/>
+    <circle class="node-lit" cx="128" cy="1080" r="26"/>
+    <circle class="node-lit" cx="128" cy="1340" r="26"/>
+  </g>
+</svg>
