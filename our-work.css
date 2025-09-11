@@ -311,8 +311,8 @@ html {
 
 @media (max-width: 1024px) {
     .section-content {
-        margin-left: 0; /* Centered with timeline */
-        padding-left: 1.5rem; /* Slightly less padding on medium screens */
+        margin: 0 auto; /* Properly centered */
+        padding: 0 1.5rem; /* Balanced padding on medium screens */
     }
     
     .mini-picker {
@@ -392,8 +392,7 @@ html {
     z-index: 2;
     position: relative;
     margin: 0 auto;
-    margin-left: 0; /* Centered with timeline */
-    padding-left: 2rem; /* Add left padding to avoid timeline overlap */
+    padding: 0 2rem; /* Balanced padding on both sides */
 }
 
 /* Reveal System */
